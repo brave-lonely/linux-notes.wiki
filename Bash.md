@@ -1,5 +1,5 @@
 ### 1.Bash环境配置文件:
-login-shell会先读取配置文件/etc/profile文件,这是系统整体的配置文件，不要随意改动。之后会加载使用者自定定义的配置，分别是~/.bash_profile 或 ~/.bash_login 或 ~/.profile：属于使用者个人配置，加载优先级从高到低。如果~/.bash_profile文件存在。将不会再加载~/.bash_login和~/.profile文件。
+login-shell会先读取配置文件/etc/profile文件,这是系统整体的配置文件，不要随意改动。之后会加载使用者自定义的配置，分别是~/.bash_profile 或 ~/.bash_login 或 ~/.profile：属于使用者个人配置，加载优先级从高到低。如果~/.bash_profile文件存在。将不会再加载~/.bash_login和~/.profile文件。
 
 
 ### 2.变量的取用
@@ -28,7 +28,9 @@ MYPATH2='my path is $PATH'
 
 #### 3.3 变量累加
 PATH=$PATH:$HOME/bin
+
 PATH="$PATH":$HOME/bin
+
 PATH=${PATH}:$HOME/bin
 
 
